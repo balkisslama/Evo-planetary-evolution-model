@@ -296,10 +296,10 @@ approximate, not exact.
 
 ### 5. Container (a wall around the cell)
 
-| Rule                                                      | Threshold                                                          | Evidence | Source                                                          |
-| --------------------------------------------------------- | ------------------------------------------------------------------ | -------- | --------------------------------------------------------------- |
-| Simple cell walls (fatty acids) fall apart in salty water | Fail at seawater-level salt and with a little magnesium or calcium | Medium   | Monnard et al. 2002, https://doi.org/10.1089/153110702753621321 |
-| Cell walls in liquid methane                              | Predicted by computer only, never made in a lab                    | Weak     | Stevenson et al. 2015 (study 8)                                 |
+| Rule                                                      | Threshold                                                          | Evidence | Source                                                         |
+| --------------------------------------------------------- | ------------------------------------------------------------------ | -------- | -------------------------------------------------------------- |
+| Simple cell walls (fatty acids) fall apart in salty water | Fail at seawater-level salt and with a little magnesium or calcium | Medium   | Monnard et al. 2002, https://doi.org/10.1089/15311070260192237 |
+| Cell walls in liquid methane                              | Predicted by computer only, never made in a lab                    | Weak     | Stevenson et al. 2015 (study 8)                                |
 
 ### 6. Stability and time
 
