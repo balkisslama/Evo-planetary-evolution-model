@@ -52,7 +52,7 @@ def score_requirements(p):
     temp = p["surface_temp"]
     under_ice = p["ocean_under_ice"] == "yes"
 
-    # 1. Liquid
+    # 1. Liquid: the right temperature AND enough of it
     if liquid == "none":
         s_liquid = 0.0
     elif liquid == "water" and under_ice:
@@ -60,6 +60,10 @@ def score_requirements(p):
     else:
         low, high = LIQUID_WINDOWS[liquid]
         s_liquid = fade(temp, low, high, margin=15)
+        if liquid != "cloud":
+            # FIX 1: a surface liquid must cover enough of the planet.
+            # 10% or more = full score; below that, it fades to 0 at 0% (Evo's choice)
+            s_liquid *= fade(p["liquid_cover"], 10, 100, margin=10)
 
     # 2. Energy
     s_light = min(1.0, p["light_received"] / 0.1)
@@ -75,6 +79,11 @@ def score_requirements(p):
     if liquid in WATER_BASED:
         blocks.append(LEVEL[p["phosphorus_available"]])
     s_blocks = min(blocks)
+    # FIX 3: the air changes how easily building blocks form (Miller 1953)
+    if p["atmosphere_type"] == "reducing":
+        s_blocks = min(1.0, s_blocks + 0.15)   # hydrogen-rich air: more building blocks
+    elif p["atmosphere_type"] == "oxidizing":
+        s_blocks *= 0.8                        # free oxygen breaks them down
 
     # 4. Self-copying molecules
     if liquid == "none":
@@ -88,11 +97,12 @@ def score_requirements(p):
 
     # 5. Container
     if liquid in WATER_BASED:
-        s_salt = fade(p["salinity"], 0, 40, margin=60)
+        # FIX 2: salt always counts. Fresh rain pools (wet-dry cycles) only
+        # raise the limit from 40 to 100, they no longer cancel salt completely
+        salt_limit = 100 if (liquid == "water" and p["wet_dry_cycles"] == "yes") else 40
+        s_salt = fade(p["salinity"], 0, salt_limit, margin=60)
         s_ph = fade(p["ph"], 6, 9, margin=2)
         s_container = min(s_salt, s_ph)
-        if liquid == "water" and p["wet_dry_cycles"] == "yes":
-            s_container = max(s_container, s_ph)   # fresh rain pools on land
     elif liquid == "methane":
         s_container = LEVEL[p["nitrogen_available"]]
     elif liquid == "ammonia":

@@ -414,3 +414,21 @@ Step C. Multiply by how strong the evidence is.
 
 The weights (1.0, 0.8, 0.5) are Evo's own choice, not taken from a study.
 They are kept simple on purpose, and the app lets the user see them.
+
+### Update: 3 rules added after testing on simulated planets
+
+Testing on 10,000 simulated planets (notebook 5) showed that some columns had no effect.
+These 3 rules fix that:
+
+1. Liquid cover: a surface liquid must cover at least 10% of the planet to score fully.
+   Below 10%, the liquid score fades to 0 at 0%. A planet with almost no water left
+   cannot support life on its surface. The 10% line is Evo's own choice.
+2. Salt with rain pools: wet-dry cycles (rain pools on land) dilute salt, so the salt
+   limit rises from 40 to 100, but salt still counts. Very salty water breaks apart
+   the simple bubbles that early cells used as containers (Monnard et al. 2002,
+   https://doi.org/10.1089/15311070260192237).
+3. Type of air: a "reducing" air (rich in hydrogen and methane) adds 0.15 to the
+   building blocks score, because the Miller experiment made amino acids in that kind
+   of air (Miller 1953, https://doi.org/10.1126/science.117.3046.528).
+   An "oxidizing" air (with free oxygen) lowers it by 20%, because oxygen breaks
+   these molecules down. The amounts (0.15 and 20%) are Evo's own choices.
