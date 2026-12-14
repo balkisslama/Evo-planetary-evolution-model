@@ -1,0 +1,68 @@
+NASA columns:
+pl_name
+hostname
+default_flag
+disc_year
+discoverymethod
+pl_pubdate
+st_spectype
+st_teff
+st_lum
+st_mass
+st_rad
+st_met
+pl_bmasse
+pl_bmasseerr1
+pl_bmasseerr2
+pl_rade
+pl_radeerr1
+pl_radeerr2
+pl_orbsmax
+pl_orbper
+pl_orbeccen
+pl_eqt
+pl_insol
+sy_dist
+ra
+dec
+pl_orbsmax_filled
+st_lum_filled
+pl_insol_filled
+pl_eqt_filled
+pl_bmasse_filled
+pl_rade_filled
+
+Model inputs (33):
+star_temp = 5800.0
+star_brightness = 0.72
+star_mass = 1.0
+star_age = 0.6
+star_uv = 5.0
+star_flares = high
+planet_mass = 1.0
+planet_radius = 1.0
+orbit_distance = 1.0
+light_received = 0.72
+planet_temp_no_air = 233.0
+surface_temp = 300.0
+surface_gravity = 1.0
+tidally_locked = no
+magnetic_field = yes
+liquid_type = water
+liquid_cover = 90.0
+wet_dry_cycles = yes
+ocean_under_ice = no
+salinity = 60.0
+ph = 7.0
+surface_pressure = 1.0
+atmosphere_type = neutral
+co2 = 1.0
+oxygen = 1e-05
+volcanic_activity = high
+hydrothermal_vents = yes
+lightning = yes
+carbon_available = high
+nitrogen_available = medium
+phosphorus_available = medium
+borate_present = yes
+impact_rate = 1000.0
