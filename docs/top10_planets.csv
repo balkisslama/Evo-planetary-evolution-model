@@ -1,0 +1,11 @@
+,pl_name,hostname,distance_ly,avg_plausibility,prob_evolving_life,main_limiting_factor
+1,HD 95735 c,GJ 411,18.5,15.6,0.11,liquid
+2,GJ 1151 c,GJ 1151,26.2,14.2,0.12,liquid
+3,GJ 667 C g,GJ 667 C,23.6,12.4,0.11,liquid
+4,Wolf 1061 d,Wolf 1061,14.0,11.9,0.08,liquid
+5,GJ 273 b,GJ 273,19.3,10.6,0.0,container
+6,GJ 682 c,GJ 682,16.3,10.2,0.06,liquid
+7,Kepler-1554 b,Kepler-1554,3086.7,9.6,0.0,container
+8,Kapteyn c,Kapteyn,12.8,8.8,0.03,liquid
+9,Kepler-1649 c,Kepler-1649,300.5,8.7,0.05,liquid
+10,Kepler-1653 b,Kepler-1653,,8.5,0.0,container
