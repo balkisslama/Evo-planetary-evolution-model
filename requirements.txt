@@ -5,3 +5,7 @@ seaborn
 scikit-learn
 streamlit
 jupyter
+joblib
+bcrypt
+plotly
+requests

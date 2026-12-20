@@ -4,3 +4,5 @@ __pycache__/
 
 data/raw/*.csv
 data/*.db
+data/users.db
+__pycache__/
