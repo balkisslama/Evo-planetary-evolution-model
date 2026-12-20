@@ -1,0 +1,9 @@
+key,event,billion_years_ago,million_years_after_start,evidence,source,link
+first_cells,First living cells (fossil microbe mats called stromatolites),3.5,440,Strong,"Allwood et al. 2006, Nature: 3.43-billion-year-old stromatolite reef",https://doi.org/10.1038/nature04764
+photosynthesis,Life starts making oxygen from sunlight and water,2.95,990,Medium,"Planavsky et al. 2014, Nature Geoscience: oxygen-making photosynthesis about 0.5 billion years before the Great Oxidation Event",https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/planavsky_natgeo_2014.pdf
+oxygen_rise_1,Great Oxidation Event: oxygen first stays in the air,2.4,1540,Strong,"Lyons, Reinhard & Planavsky 2014, Nature: the rise of oxygen in Earth's early ocean and atmosphere",https://doi.org/10.1038/nature13068
+complex_cells,"Complex cells (cells with a nucleus, like ours)",1.65,2290,Medium,"Javaux, Knoll & Walter 2001, Nature: complex cells (eukaryotes) about 1.5 billion years ago",https://www.nature.com/articles/35083562
+multicellular,Many-celled life (red algae Bangiomorpha),1.05,2890,Strong,"Gibson et al. 2018, Geology: Bangiomorpha, a many-celled red alga, dated to 1.05 billion years ago",https://authors.library.caltech.edu/83811
+oxygen_rise_2,Second oxygen rise: air gets close to today's oxygen,0.6,3340,Medium,"Och & Shields-Zhou 2012, Earth-Science Reviews: the Neoproterozoic Oxygenation Event (second big oxygen rise)",https://ui.adsabs.harvard.edu/abs/2012ESRv..110...26O/abstract
+animals,Moving animals (Dickinsonia),0.558,3382,Strong,"Bobrovskiy et al. 2018, Science: Dickinsonia, 558 million years ago, is an animal",https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal
+land_life,Life on land (first land plants),0.47,3470,Strong,"Wellman, Osterloff & Mohiuddin 2003, Nature: fragments of the earliest land plants (about 475 million years ago)",https://www.nature.com/articles/nature01884
